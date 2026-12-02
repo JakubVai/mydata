@@ -11,4 +11,4 @@ description = "My personal information package"
 packages = ["mydata"]
 
 [tool.setuptools.package-data]
-mydata = ["../data/*.txt"]
+mydata = ["data/*.txt"]
