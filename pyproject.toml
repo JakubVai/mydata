@@ -5,11 +5,10 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mydata"
 version = "0.1.0"
-description = "My private data package"
-dependencies = ["pandas"]
+description = "My personal information package"
 
-[tool.setuptools.packages.find]
-include = ["mydata*"]
+[tool.setuptools]
+packages = ["mydata"]
 
 [tool.setuptools.package-data]
-mydata = ["data/*"]
+mydata = ["../data/*.txt"]
