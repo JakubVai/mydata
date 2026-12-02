@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mydata"
+version = "0.1.0"
+description = "My personal data package"
+dependencies = ["pandas"]
+
+[tool.setuptools.packages.find]
+include = ["mydata*"]
+
+[tool.setuptools.package-data]
+mydata = ["data/*"]
